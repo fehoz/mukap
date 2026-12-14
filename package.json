@@ -1,0 +1,5 @@
+{
+  "name": "mukap",
+  "version": "0.1.0",
+  "description": "mukap: compact cron utility for cadence lint (typescript)"
+}
